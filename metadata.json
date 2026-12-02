@@ -1,0 +1,6 @@
+{
+  "name": "Black Library Chronicle — Warhammer 40,000 Literary Timeline",
+  "description": "An interactive historical timeline and archival catalog of Warhammer 40,000 and Horus Heresy books, audiobooks, and audio dramas across Imperial and publication history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
